@@ -60,3 +60,7 @@ Every setting, the ticket and investigation setup, troubleshooting and how it wo
 ## Status
 
 A personal project, built for my own daily use. It works for me, and it may have rough edges for you.
+
+## License
+
+[MIT](LICENSE). Use it, change it, share it.
