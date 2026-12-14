@@ -69,7 +69,7 @@
         "Chris"
       ],
       "jira": [
-        "ME-412"
+        "OPS-412"
       ],
       "channel": "sre-alerts",
       "category": "SRE",
