@@ -1,0 +1,7 @@
+.build/
+dist/
+*.app
+.DS_Store
+__pycache__/
+config.local.json
+tabs.local.json

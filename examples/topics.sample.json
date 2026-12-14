@@ -1,0 +1,210 @@
+{
+  "version": 1,
+  "topics": [
+    {
+      "id": "C1:f",
+      "first_seen": "2026-12-10T14:49:13Z",
+      "timeline": [
+        {
+          "ts": "2026-12-10T14:49:13Z",
+          "who": "Dana",
+          "point": "It is back, same session keys as last week"
+        }
+      ],
+      "status_log": [
+        {
+          "at": "2026-12-03T23:19:13Z",
+          "status": "debating"
+        },
+        {
+          "at": "2026-12-06T11:19:13Z",
+          "status": "quiet"
+        },
+        {
+          "at": "2026-12-10T14:49:13Z",
+          "status": "reopened"
+        }
+      ],
+      "status": "reopened",
+      "tagged": [
+        "Ben"
+      ],
+      "jira": [],
+      "channel": "sre-questions",
+      "category": "SRE",
+      "title": "Redis memory alert again",
+      "summary": "Came back after being quiet, same keys as last week.",
+      "permalink": "https://slack.com/",
+      "state": "debating",
+      "last_activity": "2026-12-10T14:49:13Z"
+    },
+    {
+      "id": "C1:a",
+      "first_seen": "2026-12-10T12:19:13Z",
+      "timeline": [
+        {
+          "ts": "2026-12-10T12:19:13Z",
+          "who": "Anna",
+          "point": "Latency alert fired on prod EU, p99 over 800ms"
+        },
+        {
+          "ts": "2026-12-10T13:19:13Z",
+          "who": "Ben",
+          "point": "Suspects the new index from the 14:00 deploy"
+        },
+        {
+          "ts": "2026-12-10T14:19:13Z",
+          "who": "Anna",
+          "point": "Proposes rollback, waiting for Chris to confirm"
+        }
+      ],
+      "status_log": [
+        {
+          "at": "2026-12-10T12:19:13Z",
+          "status": "debating"
+        }
+      ],
+      "status": "debating",
+      "tagged": [
+        "Chris"
+      ],
+      "jira": [
+        "ME-412"
+      ],
+      "channel": "sre-alerts",
+      "category": "SRE",
+      "title": "Datastore latency spike on prod EU",
+      "summary": "p99 doubled after the 14:00 deploy. Rollback is being discussed.",
+      "permalink": "https://slack.com/",
+      "state": "debating",
+      "last_activity": "2026-12-10T14:19:13Z"
+    },
+    {
+      "id": "C1:b",
+      "first_seen": "2026-12-10T14:07:13Z",
+      "timeline": [
+        {
+          "ts": "2026-12-10T14:07:13Z",
+          "who": "Dana",
+          "point": "Dead-letter alert is noisy, who owns it?"
+        }
+      ],
+      "status_log": [
+        {
+          "at": "2026-12-10T14:07:13Z",
+          "status": "raised"
+        }
+      ],
+      "status": "raised",
+      "tagged": [],
+      "jira": [],
+      "channel": "sre-questions",
+      "category": "SRE",
+      "title": "Who owns the Pub/Sub dead-letter alert?",
+      "summary": "Asked an hour ago, nobody has answered.",
+      "permalink": "https://slack.com/",
+      "state": "raised",
+      "last_activity": "2026-12-10T14:07:13Z"
+    },
+    {
+      "id": "C1:c",
+      "first_seen": "2026-12-10T06:19:13Z",
+      "timeline": [
+        {
+          "ts": "2026-12-10T03:19:13Z",
+          "who": "Eli",
+          "point": "Anyone tried the Ktor 3 upgrade?"
+        },
+        {
+          "ts": "2026-12-10T06:19:13Z",
+          "who": "Anna",
+          "point": "Yes, fine except the JWT plugin config moved"
+        }
+      ],
+      "status_log": [
+        {
+          "at": "2026-12-10T06:19:13Z",
+          "status": "answered"
+        }
+      ],
+      "status": "answered",
+      "tagged": [
+        "Anna"
+      ],
+      "jira": [],
+      "channel": "tech",
+      "category": "Tech",
+      "title": "Ktor 3 upgrade, any blockers?",
+      "summary": "Answered: go ahead, one known issue with the JWT plugin.",
+      "permalink": "https://slack.com/",
+      "state": "answered",
+      "last_activity": "2026-12-10T06:19:13Z"
+    },
+    {
+      "id": "C1:d",
+      "first_seen": "2026-12-09T09:19:13Z",
+      "timeline": [
+        {
+          "ts": "2026-12-09T09:19:13Z",
+          "who": "HR",
+          "point": "Signup link posted"
+        }
+      ],
+      "status_log": [
+        {
+          "at": "2026-12-09T09:19:13Z",
+          "status": "answered"
+        }
+      ],
+      "status": "answered",
+      "tagged": [],
+      "jira": [],
+      "channel": "general",
+      "category": "Company",
+      "title": "Summer party signup is open",
+      "summary": "Signup until Friday.",
+      "permalink": "https://slack.com/",
+      "state": "answered",
+      "last_activity": "2026-12-09T09:19:13Z"
+    },
+    {
+      "id": "C1:e",
+      "first_seen": "2026-12-06T11:19:13Z",
+      "timeline": [
+        {
+          "ts": "2026-12-06T11:19:13Z",
+          "who": "Ben",
+          "point": "Staging cert expires in 5 days"
+        },
+        {
+          "ts": "2026-12-06T13:19:13Z",
+          "who": "Chris",
+          "point": "Renewed"
+        }
+      ],
+      "status_log": [
+        {
+          "at": "2026-12-06T11:19:13Z",
+          "status": "answered"
+        },
+        {
+          "at": "2026-12-10T14:49:13Z",
+          "status": "quiet"
+        }
+      ],
+      "status": "quiet",
+      "tagged": [],
+      "jira": [],
+      "channel": "sre-alerts",
+      "category": "SRE",
+      "title": "Cert expiry warning on staging",
+      "summary": "Fixed by renewing, nobody replied after.",
+      "permalink": "https://slack.com/",
+      "state": "answered",
+      "last_activity": "2026-12-06T11:19:13Z"
+    }
+  ],
+  "last_run": "2026-12-10T15:19:13Z",
+  "updated_at": "2026-12-10T15:19:13Z",
+  "last_error": null
+}
